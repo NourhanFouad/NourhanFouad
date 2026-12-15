@@ -1,19 +1,37 @@
 # Nourhan Fouad
 
-Backend developer in Cairo. I build C# / ASP.NET Core services and Python tools that take repetitive work off people's hands: price bots for shops, invoice and report generation, and document data extraction.
+**Software Developer | Backend .NET Developer | AI Engineer**
 
-**Stack:** C#, ASP.NET Core, SQL Server, Python, REST APIs, Git.
+Software Developer with hands-on professional experience in software development, backend engineering, and AI solutions. I have worked with **SOFCO Software** as a Part-Time Software Developer since October 2025 and **Inuvaira** as a Part-Time AI Engineer since February 2026.
 
-## Selected work
+I also have experience in technical education, having worked as a Coding Instructor at **3C Coding** from September 2025 to June 2026 and **iSchool** from March to May 2026.
 
-- **[whatsapp-price-bot](https://github.com/NourhanFouad/whatsapp-price-bot)** — WhatsApp bot that answers customer price questions from a shop's Excel/CSV price list, in Arabic and English, with automated tests.
-- **[telegram-price-bot](https://github.com/NourhanFouad/telegram-price-bot)** — the same price-list assistant for Telegram, with long-polling and webhook modes.
-- **[hr-attendance](https://github.com/NourhanFouad/hr-attendance)** — attendance and payroll engine in ASP.NET Core MVC: raw device punches in, worked hours and pay out.
-- **[business-dashboard](https://github.com/NourhanFouad/business-dashboard)** — upload a sales sheet and get revenue, orders, best sellers and a revenue chart.
-- **[pdf-invoices](https://github.com/NourhanFouad/pdf-invoices)** — invoice form that produces numbered PDF invoices with line items and VAT.
-- **[Impromptu_debate](https://github.com/NourhanFouad/Impromptu_debate)** — LLM debate partner that argues a position, then scores and critiques yours.
+My experience combines backend application development, database design and management, software architecture, AI integration, and workflow automation. I enjoy building practical, scalable solutions that solve real-world problems and improve business processes.
+
+## Professional Experience
+
+- **SOFCO Software** — Part-Time Software Developer | October 2025 – Present
+- **Inuvaira** — Part-Time AI Engineer | February 2026 – Present
+- **3C Coding** — Coding Instructor | September 2025 – June 2026
+- **iSchool** — Coding Instructor | March 2026 – May 2026
+
+## Technical Skills
+
+- **Programming Languages:** C#, Python, SQL
+- **Backend Development:** ASP.NET Core, ASP.NET Core Web API, MVC, Entity Framework Core
+- **Databases:** SQL Server, Database Design, Query Optimization
+- **Software Engineering:** OOP, SOLID Principles, Clean Architecture, N-Tier Architecture, Repository Pattern, RESTful APIs
+- **AI & Automation:** AI Integration, LLMs, Workflow Automation, Document Data Extraction
+- **Tools & Technologies:** Git, Azure, Postman
+
+## Education
+
+**Bachelor's Degree in Computer Science & Artificial Intelligence**  
+Helwan University | 2021 – 2025  
+Very Good with Honors | GPA: 3.25/4.0
 
 ## Contact
 
-Email: nourhanfoad520@gmail.com
-LinkedIn: https://www.linkedin.com/in/nourhann-fouaad-16401a256/
+- **Email:** nourhanfoad520@gmail.com
+- **LinkedIn:** [Nourhan Fouad](https://www.linkedin.com/in/nourhann-fouaad-16401a256/)
+- **GitHub:** [NourhanFouad](https://github.com/NourhanFouad)
